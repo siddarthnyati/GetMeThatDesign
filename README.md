@@ -1,5 +1,7 @@
 # Design AI Systems
 
+[![112 DESIGN.md files, written for AI agents](.github/banner.png)](design-md/)
+
 **DESIGN.md examples for AI coding agents, AI design tools, and website-inspired UI generation.**
 
 This repository is a curated library of `DESIGN.md` files extracted from real public websites so AI agents can generate UI that matches a known visual style, design system, and interaction language.
